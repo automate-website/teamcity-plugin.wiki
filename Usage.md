@@ -11,7 +11,7 @@
 4. Select account, project and scenarios to execute
 5. Save build step configuration
 
-## Project Build Configuration Execution
+## Project Build Execution
 After triggering of the project execution you should be able to find **Automate Website** build step execution information inside the build log:
 
 ```
