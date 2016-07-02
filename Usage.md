@@ -11,6 +11,9 @@
 4. Select account, project and scenarios to execute
 5. Save build step configuration
 
+## Configuration Parameter Delegation
+Any available configuration parameters prefixed with _website.automate.context._ are forwarded to the job execution context, e.g. _website.automate.context.url_.
+
 ## Project Build Execution
 After triggering of the project execution you should be able to find **Automate Website** build step execution information inside the build log:
 
