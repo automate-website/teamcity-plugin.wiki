@@ -16,8 +16,8 @@
 Any available configuration parameters prefixed with _website.automate.context._ are forwarded to the job execution context, e.g. _website.automate.context.url_.
 
 ### Plugin Execution Parameters
-**website.automate.executionTimeoutSec**: Time limit the execution may last in seconds. (_300_)
-**website.automate.jobStatusCheckIntervalSec**: Time interval between job status checks in seconds. (_30_)
+_website.automate.executionTimeoutSec_: Time limit the execution may last in seconds. (_300_)
+_website.automate.jobStatusCheckIntervalSec_: Time interval between job status checks in seconds. (_30_)
 
 
 ## Project Build Execution
