@@ -12,7 +12,14 @@
 5. Save build step configuration
 
 ## Configuration Parameter Delegation
+### Scenario Execution Context
 Any available configuration parameters prefixed with _website.automate.context._ are forwarded to the job execution context, e.g. _website.automate.context.url_.
+
+### Plugin Execution Parameters
+| name | description | default |
+| website.automate.executionTimeoutSec | Time limit the execution may last in seconds. | 300 |
+| website.automate.jobStatusCheckIntervalSec | Time interval between job status checks in seconds. | 30 |
+
 
 ## Project Build Execution
 After triggering of the project execution you should be able to find **Automate Website** build step execution information inside the build log:
